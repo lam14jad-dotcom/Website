@@ -1,0 +1,742 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - Lamia ELJADIRI | Docteure en Informatique</title>
+    <meta name="description" content="Formatrice passionnée et expérimentée dans le domaine de la formation professionnelle en Informatique">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        
+
+        :root {
+            /* Custom n8n chat widget color theme: red */
+              --chat--color--primary: #e11d48 !important;   /* Red main */
+              --chat--color--primary-shade-50: #be123c !important;
+              --chat--color--primary--shade-100: #9f1239 !important;
+              --chat--color--secondary: #e11d48 !important;
+              --chat--color-secondary-shade-50: #be123c !important;
+            /* Palette de couleurs cohérente */
+            --primary-900: #1e1b4b;
+            --primary-700: #4c1d95;
+            --primary-600: #6d28d9;
+            --primary-500: #8b5cf6;
+            --primary-400: #a78bfa;
+            --primary-300: #c4b5fd;
+            --primary-200: #ddd6fe;
+            --primary-100: #ede9fe;
+            --primary-50: #f5f3ff;
+            
+            --dark-900: #0f172a;
+            --dark-800: #1e293b;
+            --dark-700: #334155;
+            --dark-600: #475569;
+            --dark-500: #64748b;
+            --dark-400: #94a3b8;
+            --dark-300: #cbd5e1;
+            --dark-200: #e2e8f0;
+            --dark-100: #f1f5f9;
+            --dark-50: #f8fafc;
+            
+            --light: #ffffff;
+            --light-opacity-90: rgba(255, 255, 255, 0.9);
+            
+            /* Effets visuels */
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 
+                      0 2px 4px -1px rgba(0, 0, 0, 0.04);
+            --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 
+                         0 4px 6px -2px rgba(0, 0, 0, 0.03);
+            --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.08), 
+                         0 10px 10px -5px rgba(0, 0, 0, 0.02);
+            --shadow-xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            --shadow-primary: 0 10px 15px -3px rgba(166, 66, 212, 0.2), 
+                              0 4px 6px -2px rgba(166, 66, 212, 0.15);
+            
+            /* Animations */
+            --transition-base: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-movement: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+            --transition-fade: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+            
+            /* Espacements */
+            --space-3xs: 0.25rem;
+            --space-2xs: 0.5rem;
+            --space-xs: 0.75rem;
+            --space-sm: 1rem;
+            --space-md: 1.25rem;
+            --space-lg: 1.5rem;
+            --space-xl: 2rem;
+            --space-2xl: 3rem;
+            --space-3xl: 4rem;
+            
+            /* Typographie */
+            --text-xs: 0.75rem;
+            --text-sm: 0.875rem;
+            --text-base: 1rem;
+            --text-lg: 1.125rem;
+            --text-xl: 1.25rem;
+            --text-2xl: 1.5rem;
+            --text-3xl: 1.875rem;
+            --text-4xl: 2.25rem;
+            --text-5xl: 3rem;
+            --text-6xl: 3.75rem;
+            
+            /* Bordures */
+            --radius-sm: 0.25rem;
+            --radius: 0.5rem;
+            --radius-md: 0.75rem;
+            --radius-lg: 1rem;
+            --radius-xl: 1.5rem;
+            --radius-full: 9999px;
+        }
+
+        /* Reset */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            color: var(--dark-800);
+            background-color: var(--light);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+            overflow-x: hidden;
+        }
+
+        /* Navigation principale */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: var(--light-opacity-90);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: var(--shadow-sm);
+            z-index: 1000;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+            transition: var(--transition-base);
+        }
+
+        header.scrolled {
+            box-shadow: var(--shadow-md);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: var(--space-sm) var(--space-xl);
+            max-width: 1440px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: var(--text-2xl);
+            font-weight: 800;
+            color: var(--dark-900);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: var(--space-3xs);
+            transition: var(--transition-base);
+            position: relative;
+        }
+
+        .logo:hover {
+            transform: translateX(3px);
+        }
+
+        .logo span {
+            color: var(--primary-600);
+            transition: var(--transition-base);
+        }
+
+        .logo:hover span {
+            transform: rotate(8deg) scale(1.1);
+        }
+
+        .logo-badge {
+            position: absolute;
+            right: -8px;
+            top: -8px;
+            background: var(--primary-600);
+            color: white;
+            width: 20px;
+            height: 20px;
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--text-xs);
+            font-weight: 700;
+            transform: rotate(15deg);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: var(--space-md);
+        }
+
+        .nav-links a {
+            color: var(--dark-700);
+            text-decoration: none;
+            font-weight: 500;
+            padding: var(--space-3xs) var(--space-xs);
+            position: relative;
+            font-size: var(--text-base);
+            transition: var(--transition-base);
+            display: inline-block;
+            border-radius: var(--radius-sm);
+        }
+
+        .nav-links a::before {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background: linear-gradient(90deg, var(--primary-600), var(--primary-400));
+            transition: var(--transition-base);
+            border-radius: var(--radius-full);
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-700);
+            transform: translateY(-1px);
+            background-color: var(--primary-50);
+        }
+
+        .nav-links a:hover::before {
+            width: 100%;
+        }
+
+        .nav-links a.active {
+            color: var(--primary-700);
+            font-weight: 600;
+            background-color: var(--primary-50);
+        }
+
+        .nav-links a.active::before {
+            width: 100%;
+        }
+
+        /* Menu burger pour mobile */
+        .burger {
+            display: none;
+            cursor: pointer;
+        }
+
+        .burger div {
+            width: 25px;
+            height: 3px;
+            background-color: var(--dark-700);
+            margin: 5px;
+            transition: var(--transition-base);
+        }
+
+        /* Section Hero */
+        .hero-section {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: var(--space-3xl) var(--space-xl);
+            position: relative;
+            background-color: var(--light);
+            background-image: 
+                radial-gradient(at 80% 20%, var(--primary-100) 0%, transparent 60%),
+                radial-gradient(at 20% 80%, var(--primary-100) 0%, transparent 60%);
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        /* Cadre photo premium avec effets sophistiqués */
+        .photo-container {
+            position: relative;
+            width: 240px;
+            height: 240px;
+            margin: 0 auto var(--space-xl);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-section .profile-photo {
+            width: 100%;
+            height: 100%;
+            border-radius: var(--radius-full);
+            object-fit: cover;
+            object-position: center top;
+            border: 6px solid var(--light);
+            box-shadow: 
+                var(--shadow-lg),
+                0 0 0 12px var(--primary-100),
+                0 0 0 15px var(--primary-50);
+            position: relative;
+            z-index: 1;
+            transition: var(--transition-movement);
+            filter: grayscale(10%) contrast(110%);
+            transform-style: preserve-3d;
+        }
+
+        /* Effet de profondeur */
+        .photo-container::before {
+            content: '';
+            position: absolute;
+            inset: -15px;
+            border-radius: var(--radius-full);
+            background: linear-gradient(
+                135deg, 
+                var(--primary-400) 0%, 
+                var(--primary-600) 50%, 
+                transparent 100%
+            );
+            z-index: 0;
+            opacity: 0.3;
+            transition: var(--transition-fade);
+            transform: translateZ(-10px);
+        }
+
+        /* Effet au survol */
+        .photo-container:hover .profile-photo {
+            transform: 
+                scale(1.05) 
+                rotateZ(1deg) 
+                translateY(-5px);
+            box-shadow: 
+                var(--shadow-xl),
+                0 0 0 12px var(--primary-200),
+                0 0 0 15px var(--primary-100),
+                0 10px 30px rgba(139, 92, 246, 0.3);
+            filter: grayscale(0%) contrast(115%);
+        }
+
+        /* Lueur subtile */
+        .photo-container::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 100%;
+            height: 100%;
+            border-radius: var(--radius-full);
+            background: radial-gradient(
+                circle at center,
+                rgba(199, 210, 254, 0.8) 0%,
+                transparent 70%
+            );
+            transform: translate(-50%, -50%) scale(1.1);
+            z-index: -1;
+            opacity: 0.6;
+            transition: var(--transition-fade);
+        }
+
+        /* Animation subtile au chargement */
+        @keyframes float-in {
+            0% {
+                opacity: 0;
+                transform: translateY(20px) scale(0.95);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .profile-photo {
+            animation: float-in 0.8s cubic-bezier(0.23, 1, 0.32, 1) both;
+            animation-delay: 0.3s;
+        }
+
+        .hero-section h1 {
+            margin-bottom: var(--space-md);
+            font-size: clamp(var(--text-3xl), 5vw, var(--text-5xl));
+        }
+
+        .hero-section .tagline {
+            font-size: var(--text-xl);
+            color: var(--dark-600);
+            margin-bottom: var(--space-xl);
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            position: relative;
+            padding-bottom: var(--space-md);
+        }
+
+        .hero-section .tagline::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary-500), var(--primary-300));
+            border-radius: var(--radius-full);
+        }
+
+        .specialization {
+            display: inline-block;
+            background-color: var(--primary-50);
+            color: var(--primary-700);
+            padding: var(--space-xs) var(--space-lg);
+            border-radius: var(--radius-full);
+            font-weight: 600;
+            margin-bottom: var(--space-xl);
+            border: 1px solid var(--primary-100);
+            box-shadow: var(--shadow-sm);
+        }
+
+        /* Boutons */
+        .boutons-accueil {
+            display: flex;
+            gap: var(--space-md);
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .bouton {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: var(--space-sm) var(--space-lg);
+            border-radius: var(--radius);
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition-movement);
+            font-size: var(--text-base);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .bouton::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            transition: var(--transition-base);
+        }
+
+        .bouton-principal {
+            color: var(--light);
+            box-shadow: var(--shadow-primary);
+        }
+
+        .bouton-principal::before {
+            background: linear-gradient(135deg, var(--primary-600), var(--primary-400));
+        }
+
+        .bouton-principal:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .bouton-principal:hover::before {
+            filter: brightness(1.1);
+        }
+
+        .bouton-contour {
+            color: var(--primary-500);
+            background: transparent;
+            box-shadow: inset 0 0 0 2px var(--primary-300);
+        }
+
+        .bouton-contour::before {
+            background: linear-gradient(135deg, var(--primary-500), var(--primary-700));
+            opacity: 0;
+        }
+
+        .bouton-contour:hover {
+            color: var(--light);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        .bouton-contour:hover::before {
+            opacity: 1;
+        }
+
+        /* Pied de page */
+        footer {
+            background: var(--dark-900);
+            color: white;
+            padding: var(--space-3xl) 0 var(--space-2xl);
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 var(--space-xl);
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: var(--space-xl);
+            margin-bottom: var(--space-xl);
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--dark-300);
+            text-decoration: none;
+            transition: var(--transition-base);
+        }
+
+        .footer-links a:hover {
+            color: var(--light);
+        }
+
+        footer p {
+            color: var(--dark-400);
+            margin: 0 auto;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                position: absolute;
+                right: 0;
+                top: 100%;
+                background: var(--light-opacity-90);
+                backdrop-filter: blur(12px);
+                -webkit-backdrop-filter: blur(12px);
+                width: 100%;
+                flex-direction: column;
+                align-items: center;
+                padding: var(--space-md) 0;
+                clip-path: circle(0px at 90% -10%);
+                transition: var(--transition-fade);
+                pointer-events: none;
+            }
+
+            .nav-links.active {
+                clip-path: circle(1000px at 90% -10%);
+                pointer-events: all;
+            }
+
+            .nav-links a {
+                padding: var(--space-sm) var(--space-xl);
+                opacity: 0;
+            }
+
+            .nav-links.active a {
+                opacity: 1;
+                transition: opacity 0.5s ease 0.2s;
+            }
+
+            .burger {
+                display: block;
+            }
+
+            .burger.active .line1 {
+                transform: rotate(-45deg) translate(-5px, 6px);
+            }
+
+            .burger.active .line2 {
+                opacity: 0;
+            }
+
+            .burger.active .line3 {
+                transform: rotate(45deg) translate(-5px, -6px);
+            }
+
+            .hero-section {
+                padding: calc(6rem + var(--space-lg)) var(--space-md) var(--space-2xl);
+            }
+
+            .hero-section h1 {
+                font-size: clamp(var(--text-3xl), 8vw, var(--text-4xl));
+            }
+
+            .hero-section .tagline {
+                font-size: var(--text-lg);
+            }
+
+            .photo-container {
+                width: 200px;
+                height: 200px;
+            }
+
+            .boutons-accueil {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .bouton {
+                width: 100%;
+                max-width: 280px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            :root {
+                --space-sm: 0.75rem;
+                --space-md: 1rem;
+                --space-lg: 1.25rem;
+            }
+
+            .photo-container {
+                width: 180px;
+                height: 180px;
+            }
+            
+            .specialization {
+                font-size: var(--text-sm);
+                padding: var(--space-2xs) var(--space-md);
+            }
+        }
+    </style>
+    
+</head>
+<body>
+    <!-- Navigation principale -->
+    <header id="main-header">
+        <nav>
+            <a href="Accueil.html" class="">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Lamia ELJADIRI</span>
+                <span class="logo-badge">PRO</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="Accueil.html" class="active">Accueil</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="formation.html">Formations</a></li>
+                <li><a href="diplome.html">Diplômes</a></li>
+                <li><a href="experience.html">Expérience</a></li>
+                <li><a href="galrie.html">Galerie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Section Hero -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <div class="photo-container">
+                <img src="C:\Users\pc\Documents\Site web formatrice\Design sans titre (5).png" alt="Lamia ELJADIRI" class="profile-photo">
+            </div>
+            <h1>Lamia ELJADIRI</h1>
+            <div class="specialization">Docteure en Informatique</div>
+            <p class="tagline">Formatrice passionnée et expérimentée dans le domaine de la formation professionnelle en Informatique</p>
+            <div class="boutons-accueil">
+                <a href="apropos.html" class="bouton bouton-principal">À Propos De Moi</a>
+                <a href="contact.html" class="bouton bouton-contour">Contactez-moi</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="mentions-legales.html">Mentions légales</a>
+                <a href="politique-confidentialite.html">Confidentialité</a>
+                <a href="cookies.html">Cookies</a>
+            </div>
+            <p>&copy; DIA 2025 Hommage à Lamia ELJADIRI, pour son excellence en formation.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Script pour le menu burger et le header scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const burger = document.querySelector('.burger');
+            const navLinks = document.querySelector('.nav-links');
+            const header = document.getElementById('main-header');
+            
+            // Menu burger
+            burger.addEventListener('click', function() {
+                navLinks.classList.toggle('active');
+                burger.classList.toggle('active');
+            });
+            
+            // Header scroll
+            window.addEventListener('scroll', function() {
+                if (window.pageYOffset > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+            
+            // Fermer le menu au clic sur un lien
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('active');
+                    burger.classList.remove('active');
+                });
+            });
+        });
+    </script>
+
+<!--
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+<script type="module">
+	import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+	createChat({
+		webhookUrl: 'https://jadlam.app.n8n.cloud/webhook/adabddfc-df88-4657-854d-7f768713b0c4/chat'
+	});
+</script>
+-->
+
+
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+<script type="module">
+    import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+    createChat({
+        webhookUrl: 'https://jadlam.app.n8n.cloud/webhook/adabddfc-df88-4657-854d-7f768713b0c4/chat',
+        agentName: "Lamia's Assistant Bot",
+        theme: {
+            primaryColor: "#e74266",
+            secondaryColor: "#db4061",
+            backgroundColor: "#fff",
+            fontColor: "#101330"
+        },
+        initialMessages: [
+            "👋 Welcome! I'm Lamia's Assistant Bot. Any information to provide you about Dr. Lamia ELJADIRI? "
+        ]
+    });
+</script>
+
+</body>
+</html>

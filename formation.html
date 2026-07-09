@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formations - Lamia ELJADIRI | Formatrice Professionnelle</title>
+    <meta name="description" content="Découvrez les formations complémentaires suivies par Lamia ELJADIRI pour enrichir ses compétences en informatique, pédagogie et recherche scientifique.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            /* Système de couleurs cohérent */
+            --primary-900: #1e1b4b;
+            --primary-700: #4c1d95;
+            --primary-600: #6d28d9;
+            --primary-500: #8b5cf6;
+            --primary-400: #a78bfa;
+            --primary-300: #c4b5fd;
+            --primary-100: #ede9fe;
+            --primary-50: #f5f3ff;
+            
+            --dark-900: #0f172a;
+            --dark-800: #1e293b;
+            --dark-700: #334155;
+            --dark-600: #475569;
+            --dark-500: #64748b;
+            --dark-400: #94a3b8;
+            --dark-300: #cbd5e1;
+            --dark-200: #e2e8f0;
+            --dark-100: #f1f5f9;
+            --dark-50: #f8fafc;
+            
+            --light: #ffffff;
+            --light-opacity-90: rgba(255, 255, 255, 0.9);
+            
+            /* Effets visuels */
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 
+                      0 2px 4px -1px rgba(0, 0, 0, 0.04);
+            --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 
+                         0 4px 6px -2px rgba(0, 0, 0, 0.03);
+            --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.08), 
+                         0 10px 10px -5px rgba(0, 0, 0, 0.02);
+            --shadow-primary: 0 10px 15px -3px rgba(166, 66, 212, 0.2), 
+                              0 4px 6px -2px rgba(166, 66, 212, 0.15);
+            
+            /* Animations */
+            --transition-base: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-movement: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+            --transition-fade: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+            
+            /* Espacements */
+            --space-3xs: 0.25rem;
+            --space-2xs: 0.5rem;
+            --space-xs: 0.75rem;
+            --space-sm: 1rem;
+            --space-md: 1.25rem;
+            --space-lg: 1.5rem;
+            --space-xl: 2rem;
+            --space-2xl: 3rem;
+            --space-3xl: 4rem;
+            
+            /* Typographie */
+            --text-xs: 0.75rem;
+            --text-sm: 0.875rem;
+            --text-base: 1rem;
+            --text-lg: 1.125rem;
+            --text-xl: 1.25rem;
+            --text-2xl: 1.5rem;
+            --text-3xl: 1.875rem;
+            --text-4xl: 2.25rem;
+            --text-5xl: 3rem;
+            --text-6xl: 3.75rem;
+            
+            /* Bordures */
+            --radius-sm: 0.25rem;
+            --radius: 0.5rem;
+            --radius-md: 0.75rem;
+            --radius-lg: 1rem;
+            --radius-xl: 1.5rem;
+            --radius-full: 9999px;
+        }
+
+        /* Reset */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            color: var(--dark-800);
+            background-color: var(--light);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+            overflow-x: hidden;
+        }
+
+        /* Typographie */
+        h1, h2, h3, h4, h5 {
+            font-weight: 700;
+            line-height: 1.2;
+            letter-spacing: -0.025em;
+            margin-bottom: var(--space-md);
+        }
+
+        h1 {
+            font-size: clamp(var(--text-4xl), 5vw, var(--text-6xl));
+            background: linear-gradient(90deg, var(--primary-700), var(--primary-500));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            line-height: 1.1;
+            font-family: 'Playfair Display', serif;
+        }
+
+        h2 {
+            font-size: clamp(var(--text-2xl), 4vw, var(--text-4xl));
+            color: var(--dark-900);
+            margin-bottom: var(--space-lg);
+            text-align: center;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-500), var(--primary-300));
+            border-radius: var(--radius-full);
+        }
+
+        h3 {
+            font-size: var(--text-xl);
+            color: var(--primary-700);
+            margin-bottom: var(--space-sm);
+        }
+
+        p {
+            color: var(--dark-600);
+            max-width: 65ch;
+            font-size: var(--text-lg);
+            line-height: 1.7;
+            margin-bottom: var(--space-md);
+        }
+
+        /* Navigation cohérente */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: var(--light-opacity-90);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: var(--shadow-sm);
+            z-index: 1000;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+            transition: var(--transition-base);
+        }
+
+        header.scrolled {
+            box-shadow: var(--shadow-md);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: var(--space-sm) var(--space-xl);
+            max-width: 1440px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: var(--text-2xl);
+            font-weight: 800;
+            color: var(--dark-900);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: var(--space-3xs);
+            transition: var(--transition-base);
+            position: relative;
+        }
+
+        .logo:hover {
+            transform: translateX(3px);
+        }
+
+        .logo span {
+            color: var(--primary-600);
+            transition: var(--transition-base);
+        }
+
+        .logo:hover span {
+            transform: rotate(8deg) scale(1.1);
+        }
+
+        .logo-badge {
+            position: absolute;
+            right: -8px;
+            top: -8px;
+            background: var(--primary-600);
+            color: white;
+            width: 20px;
+            height: 20px;
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--text-xs);
+            font-weight: 700;
+            transform: rotate(15deg);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: var(--space-md);
+        }
+
+        .nav-links a {
+            color: var(--dark-700);
+            text-decoration: none;
+            font-weight: 500;
+            padding: var(--space-3xs) var(--space-xs);
+            position: relative;
+            font-size: var(--text-base);
+            transition: var(--transition-base);
+            display: inline-block;
+            border-radius: var(--radius-sm);
+        }
+
+        .nav-links a::before {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background: linear-gradient(90deg, var(--primary-600), var(--primary-400));
+            transition: var(--transition-base);
+            border-radius: var(--radius-full);
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-700);
+            transform: translateY(-1px);
+            background-color: var(--primary-50);
+        }
+
+        .nav-links a:hover::before {
+            width: 100%;
+        }
+
+        .nav-links a.active {
+            color: var(--primary-700);
+            font-weight: 600;
+            background-color: var(--primary-50);
+        }
+
+        .nav-links a.active::before {
+            width: 100%;
+        }
+
+        /* Contenu principal */
+        main {
+            padding: calc(5rem + var(--space-lg)) var(--space-xl) var(--space-3xl);
+            max-width: 1440px;
+            margin: 0 auto;
+        }
+
+        /* Section hero */
+        .hero-section {
+            text-align: center;
+            margin-bottom: var(--space-3xl);
+            padding: var(--space-xl) 0;
+        }
+
+        .hero-section h1 {
+            margin-bottom: var(--space-md);
+            position: relative;
+            display: inline-block;
+        }
+
+        .hero-section h1::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-500), var(--primary-300));
+            border-radius: var(--radius-full);
+        }
+
+        .hero-section p {
+            margin: 0 auto var(--space-lg);
+            max-width: 700px;
+            font-size: var(--text-xl);
+            color: var(--dark-600);
+        }
+
+        /* Timeline des formations */
+        .timeline-container {
+            position: relative;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: var(--space-xl) 0;
+        }
+
+        .timeline {
+            position: relative;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background: linear-gradient(to bottom, var(--primary-300), var(--primary-500), var(--primary-300));
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -2px;
+            border-radius: var(--radius-full);
+        }
+
+        .timeline-item {
+            padding: var(--space-xl) var(--space-lg);
+            position: relative;
+            width: 50%;
+            box-sizing: border-box;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: var(--transition-fade);
+        }
+
+        .timeline-item.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .timeline-item:nth-child(odd) {
+            left: 0;
+            padding-right: var(--space-2xl);
+            padding-left: 0;
+            animation-delay: 0.1s;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 50%;
+            padding-left: var(--space-2xl);
+            padding-right: 0;
+            animation-delay: 0.2s;
+        }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 24px;
+            height: 24px;
+            background: var(--primary-500);
+            border: 4px solid var(--light);
+            top: var(--space-xl);
+            border-radius: 50%;
+            z-index: 1;
+            box-shadow: var(--shadow-primary);
+        }
+
+        .timeline-item:nth-child(odd)::after {
+            right: -12px;
+        }
+
+        .timeline-item:nth-child(even)::after {
+            left: -12px;
+        }
+
+        .timeline-date {
+            display: inline-block;
+            background-color: var(--primary-100);
+            color: var(--primary-700);
+            padding: var(--space-3xs) var(--space-sm);
+            border-radius: var(--radius-full);
+            font-size: var(--text-sm);
+            font-weight: 600;
+            margin-bottom: var(--space-sm);
+        }
+
+        .timeline-content {
+            background: var(--light);
+            padding: var(--space-xl);
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow);
+            position: relative;
+            transition: var(--transition-movement);
+            border: 1px solid var(--dark-100);
+        }
+
+        .timeline-content::before {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: var(--light);
+            top: 24px;
+            transform: rotate(45deg);
+            border-top: 1px solid var(--dark-100);
+            border-left: 1px solid var(--dark-100);
+            z-index: -1;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content::before {
+            right: -10px;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content::before {
+            left: -10px;
+        }
+
+        .timeline-item:hover .timeline-content {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--primary-300);
+        }
+
+        .timeline-item:hover .timeline-content::before {
+            border-color: var(--primary-300);
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--space-xs);
+            margin-top: var(--space-md);
+        }
+
+        .skill-tag {
+            background-color: var(--primary-50);
+            color: var(--primary-700);
+            padding: var(--space-3xs) var(--space-sm);
+            border-radius: var(--radius-full);
+            font-size: var(--text-sm);
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: var(--space-3xs);
+            transition: var(--transition-base);
+        }
+
+        .skill-tag:hover {
+            background-color: var(--primary-100);
+            transform: translateY(-2px);
+        }
+
+        .skill-tag i {
+            font-size: var(--text-xs);
+        }
+
+        /* Section projet professionnel */
+        .project-section {
+            margin-top: var(--space-3xl);
+            padding-top: var(--space-2xl);
+            border-top: 1px solid var(--dark-100);
+        }
+
+        .project-title {
+            text-align: center;
+            margin: var(--space-3xl) 0 var(--space-2xl);
+            position: relative;
+        }
+
+        .project-title::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 120px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-500), var(--primary-300));
+            border-radius: var(--radius-full);
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--space-xl);
+            margin-top: var(--space-xl);
+        }
+
+        .project-card {
+            background: var(--light);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition-movement);
+            border: 1px solid var(--dark-100);
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary-300);
+        }
+
+        .project-card-header {
+            background: linear-gradient(135deg, var(--primary-600), var(--primary-400));
+            color: white;
+            padding: var(--space-md);
+        }
+
+        .project-card-body {
+            padding: var(--space-lg);
+        }
+
+        .project-card h3 {
+            color: var(--primary-700);
+            margin-bottom: var(--space-sm);
+        }
+
+        .project-card ul {
+            padding-left: var(--space-md);
+            margin-bottom: var(--space-md);
+        }
+
+        .project-card li {
+            margin-bottom: var(--space-xs);
+            color: var(--dark-600);
+        }
+
+        /* Pied de page cohérent */
+        footer {
+            background: var(--dark-900);
+            color: white;
+            padding: var(--space-3xl) 0 var(--space-2xl);
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 var(--space-xl);
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: var(--space-xl);
+            margin-bottom: var(--space-xl);
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--dark-300);
+            text-decoration: none;
+            transition: var(--transition-base);
+        }
+
+        .footer-links a:hover {
+            color: var(--light);
+        }
+
+        footer p {
+            color: var(--dark-400);
+            margin: 0 auto;
+        }
+
+        /* Bouton retour en haut */
+        .back-to-top {
+            position: fixed;
+            bottom: var(--space-xl);
+            right: var(--space-xl);
+            width: 50px;
+            height: 50px;
+            background: var(--primary-500);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-lg);
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition-base);
+            z-index: 999;
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background: var(--primary-600);
+            transform: translateY(-3px);
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .timeline::before {
+                left: 31px;
+            }
+
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 0;
+            }
+
+            .timeline-item:nth-child(even) {
+                left: 0;
+            }
+
+            .timeline-item::after {
+                left: 19px;
+            }
+
+            .timeline-item:nth-child(odd)::after,
+            .timeline-item:nth-child(even)::after {
+                left: 19px;
+            }
+
+            .timeline-item:nth-child(odd) .timeline-content::before,
+            .timeline-item:nth-child(even) .timeline-content::before {
+                left: -10px;
+                right: auto;
+            }
+        }
+
+        @media (max-width: 768px) {
+            :root {
+                --space-sm: 0.875rem;
+                --space-md: 1.125rem;
+                --space-lg: 1.25rem;
+                --space-xl: 1.5rem;
+            }
+            
+            nav {
+                padding: var(--space-xs) var(--space-lg);
+                flex-direction: column;
+                gap: var(--space-sm);
+            }
+            
+            .nav-links {
+                gap: var(--space-xs);
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            main {
+                padding: calc(4rem + var(--space-sm)) var(--space-lg) var(--space-2xl);
+            }
+
+            .hero-section {
+                margin-bottom: var(--space-2xl);
+            }
+
+            .hero-section p {
+                font-size: var(--text-lg);
+            }
+
+            .timeline-content {
+                padding: var(--space-lg);
+            }
+
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            :root {
+                --space-xs: 0.5rem;
+                --space-sm: 0.75rem;
+                --space-md: 1rem;
+                --space-lg: 1.125rem;
+            }
+            
+            .hero-section h1 {
+                font-size: clamp(var(--text-3xl), 8vw, var(--text-4xl));
+            }
+            
+            .hero-section p {
+                font-size: var(--text-base);
+            }
+
+            .timeline-item {
+                padding-left: 50px;
+            }
+
+            .timeline-item::after {
+                width: 20px;
+                height: 20px;
+                left: 15px;
+            }
+
+            .timeline-content::before {
+                width: 16px;
+                height: 16px;
+                top: 20px;
+            }
+
+            .back-to-top {
+                width: 40px;
+                height: 40px;
+                right: var(--space-md);
+                bottom: var(--space-md);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation cohérente avec les autres pages -->
+    <header id="main-header">
+        <nav>
+            <a href="Accueil.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Lamia ELJADIRI</span>
+                <span class="logo-badge">PRO</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="Accueil.html">Accueil</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="formation.html" class="active">Formations</a></li>
+                <li><a href="diplome.html">Diplômes</a></li>
+                <li><a href="experience.html">Expérience</a></li>
+                <li><a href="galrie.html">Galerie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <h1>Formations Complémentaires</h1>
+            <p>Découvrez les formations que j'ai suivies pour perfectionner mes compétences et rester à la pointe des dernières technologies et méthodologies pédagogiques.</p>
+        </section>
+
+        <section class="documents-section">
+            <div class="timeline-container">
+                <div class="timeline">
+                    <!-- 2023 - Le plus récent en premier -->
+                    <div class="timeline-item">
+                        <div class="timeline-date">2023 - 40 heures</div>
+                        <div class="timeline-content">
+                            <h2>Centre de formation MindTech - Casablanca</h2>
+                            <h3>Java Framework Avancé</h3>
+                            <p>Formation intensive sur les frameworks Java modernes pour le développement d'applications d'entreprise.</p>
+                            <div class="skills-list">
+                                <span class="skill-tag"><i class="fas fa-check-circle"></i> Maven</span>
+                                <span class="skill-tag"><i class="fas fa-check-circle"></i> JUNIT</span>
+                                <span class="skill-tag"><i class="fas fa-check-circle"></i> Hibernate</span>
+                                <span class="skill-tag"><i class="fas fa-check-circle"></i> EJB3</span>
+                                <span class="skill-tag"><i class="fas fa-check-circle"></i> JSF2</span>
+                                <span class="skill-tag"><i class="fas fa-check-circle"></i> Spring</span>
+                                <span class="skill-tag"><i class="fas fa-check-circle"></i> WebServices</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2022 -->
+                    <div class="timeline-item">
+                        <div class="timeline-date">2022 - 75 heures</div>
+                        <div class="timeline-content">
+                            <h2>Formation en Data Science et IA</h2>
+                            <h3>Programme intensif</h3>
+                            <p>Parcours complet en science des données et intelligence artificielle avec projet final.</p>
+                            <div class="skills-list">
+                                <span class="skill-tag"><i class="fas fa-chart-line"></i> Data Analysis</span>
+                                <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
+                                <span class="skill-tag"><i class="fas fa-brain"></i> Machine Learning</span>
+                                <span class="skill-tag"><i class="fas fa-project-diagram"></i> MLOps</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2022 -->
+                    <div class="timeline-item">
+                        <div class="timeline-date">2022</div>
+                        <div class="timeline-content">
+                            <h2>ALYM INNOVATION - Rabat</h2>
+                            <h3>Ateliers de formation avancée</h3>
+                            <p>Série d'ateliers pratiques axés sur la recherche scientifique et la pédagogie universitaire.</p>
+                            <div class="skills-list">
+                                <span class="skill-tag"><i class="fas fa-search"></i> Tools for researchers</span>
+                                <span class="skill-tag"><i class="fas fa-chalkboard-teacher"></i> Pedagogy</span>
+                                <span class="skill-tag"><i class="fas fa-pen-fancy"></i> Scientific writing</span>
+                                <span class="skill-tag"><i class="fas fa-chart-bar"></i> Data analysis</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2020 - Le plus ancien en dernier -->
+                    <div class="timeline-item">
+                        <div class="timeline-date">2020</div>
+                        <div class="timeline-content">
+                            <h2>RESEARCHER ACADEMY ELSEVIER</h2>
+                            <h3>Formations en recherche scientifique</h3>
+                            <p>Programme complet de formations sur les meilleures pratiques en recherche et publication scientifique.</p>
+                            <ul>
+                                <li>Elsevier core and research intelligence solutions (02 Avril 2020)</li>
+                                <li>Comment choisir le sujet de ma recherche ? (IMIST, 03 Avril 2020)</li>
+                                <li>Comment Collaborer Avec Des Auteurs ? (IMIST, 07 Avril 2020)</li>
+                                <li>Introduction to Elsevier Engineering Solutions (11 Avril 2020)</li>
+                                <li>Scopus: Rechercher, Découvrir, et Analyser (21 Septembre 2020)</li>
+                                <li>Best Practices in Submitting Research for Highly Selective Journals (Cell Press, 21 Avril 2020)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="project-section">
+            <h2 class="project-title">Projet Professionnel</h2>
+            
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-card-header">
+                        <h3>Projet NTIC</h3>
+                    </div>
+                    <div class="project-card-body">
+                        <p><strong>Smart School, Smart Teacher, Smart Student</strong></p>
+                        <p><em>Partenariat entre la Délégation provinciale Hay Hassani et la société multinationale HPS (Hightech Payen Systems)</em></p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-card-header">
+                        <h3>Objectifs de Recherche</h3>
+                    </div>
+                    <div class="project-card-body">
+                        <ul>
+                            <li>Intégrer une équipe de recherche de l'établissement et participer à la production scientifique</li>
+                            <li>S'orienter sur les Sciences de données et Intelligence artificielle et leurs applications</li>
+                            <li>Continuer à travailler sur les projets de recherche et s'ouvrir sur l'environnement socio-économique</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-card-header">
+                        <h3>Modules Enseignés</h3>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="skills-list">
+                            <span class="skill-tag">Architecture</span>
+                            <span class="skill-tag">Algorithmique</span>
+                            <span class="skill-tag">Langage C</span>
+                            <span class="skill-tag">Web</span>
+                            <span class="skill-tag">Structures</span>
+                            <span class="skill-tag">Systèmes</span>
+                            <span class="skill-tag">Bases de données</span>
+                            <span class="skill-tag">POO</span>
+                            <span class="skill-tag">Réseaux</span>
+                            <span class="skill-tag">UML/Merise</span>
+                            <span class="skill-tag">IA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="mentions-legales.html">Mentions légales</a>
+                <a href="politique-confidentialite.html">Confidentialité</a>
+                <a href="cookies.html">Cookies</a>
+            </div>
+            <p>&copy; DIA 2025 Hommage à Lamia ELJADIRI, pour son excellence en formation.</p>
+        </div>
+    </footer>
+
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script>
+        // Animation des éléments de la timeline
+        document.addEventListener('DOMContentLoaded', function() {
+            const timelineItems = document.querySelectorAll('.timeline-item');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            timelineItems.forEach(item => {
+                observer.observe(item);
+            });
+
+            // Bouton back to top
+            const backToTopButton = document.getElementById('backToTop');
+            
+            window.addEventListener('scroll', function() {
+                if (window.pageYOffset > 300) {
+                    backToTopButton.classList.add('visible');
+                    document.getElementById('main-header').classList.add('scrolled');
+                } else {
+                    backToTopButton.classList.remove('visible');
+                    document.getElementById('main-header').classList.remove('scrolled');
+                }
+            });
+
+            backToTopButton.addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
